@@ -47,6 +47,7 @@ void show(char map[V][H]);
 int main()
 {
 	int size;
+	
 	char map[V][H];
 
 	begin(&size, map);
